@@ -1,0 +1,165 @@
+.loader {
+    position: fixed;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    background-color: $color-black;
+    z-index: 30;
+
+    animation: loaderFadeIn 0.8s ease-in 18s forwards;
+
+    &__icon {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        opacity: 0;
+        animation: moveToCenter 8s ease-in-out forwards;
+        transform-origin: center;
+
+        &--city {
+            transform: translate(428%, -353%);
+        }
+
+        &--etalon {
+            transform: translate(-815%, -70%);
+            animation-delay: 0.8s;
+        }
+
+        &--gals {
+            transform: translate(-160%, 885%);
+            animation-delay: 1.6s;
+        }
+
+        &--ingrad {
+            transform: translate(300%, 395%);
+            animation-delay: 2.4s;
+        }
+
+        &--alcon {
+            transform: translate(-836%, -248%);
+            animation-delay: 3.2s;
+        }
+
+        &--coldy {
+            transform: translate(65%, -1445%);
+            animation-delay: 4s;
+        }
+
+        &--forma {
+            transform: translate(137%, 1164%);
+            animation-delay: 4.8s;
+        }
+
+        &--sminex {
+            transform: translate(-179%, -964%);
+            animation-delay: 5.6s;
+        }
+
+        &--veren {
+            transform: translate(-363%, 572%);
+            animation-delay: 6.4s;
+        }
+
+        &--wafi {
+            transform: translate(-100%, -2404%);
+            animation-delay: 7.2s;
+        }
+
+        &--aeon {
+            transform: translate(800%, 0);
+            animation-delay: 8s;
+        }
+
+        &--snegiri {
+            transform: translate(503%, 425%);
+            animation-delay: 8.8s;
+        }
+    }
+
+    &__icon {
+        &--whitemark {
+            animation: pulsation 5s ease 14s;
+        }
+    }
+
+    @keyframes moveToCenter {
+        0% {
+            opacity: 0;
+            scale: 1.2;
+        }
+
+        20% {
+            opacity: 0;
+        }
+
+        50% {
+            opacity: 1;
+        }
+
+        80% {
+            transform: translate(-50%, -50%) scale(0.5);
+            opacity: 0;
+        }
+
+        100% {
+            opacity: 0;
+        }
+    }
+
+    @keyframes pulsation {
+        0% {
+            transform: translate(-50%, -50%) scale(3.5);
+            opacity: 0;
+            filter: blur(20px);
+        }
+
+        10% {
+            transform: translate(-50%, -50%) scale(3.5);
+            opacity: 1;
+            filter: blur(10px);
+        }
+
+        20% {
+            transform: translate(-50%, -50%) scale(3.5);
+            opacity: 1;
+            filter: blur(0);
+        }
+
+        30% {
+            transform: translate(-50%, -50%) scale(1);
+            opacity: 1;
+        }
+
+        40% {
+            transform: translate(-50%, -50%) scale(1);
+            opacity: 0;
+        }
+
+        60% {
+            transform: translate(-50%, -50%) scale(1);
+            opacity: 1;
+        }
+
+        80% {
+            transform: translate(-50%, -50%) scale(1);
+            opacity: 0;
+        }
+
+        100% {
+            transform: translate(-50%, -50%) scale(1);
+            opacity: 1;
+        }
+    }
+
+    @keyframes loaderFadeIn {
+        0% {
+            opacity: 1;
+        }
+
+        100% {
+            opacity: 0;
+        }
+    }
+}
